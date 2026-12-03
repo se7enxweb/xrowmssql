@@ -2,7 +2,8 @@
 <software>
  <metadata>
   <name>SQL Server for eZ Publish</name>
-  <version>1.0.0</version>
+  <version>0.0.0.1</version>
+  <status>community</status>
   <copyright>Copyright (C) 2003-2011 xrow GmbH</copyright>
   <license>GNU General Public License v2.0</license>
   <info_url>http://projects.ez.no/mssql</info_url>
